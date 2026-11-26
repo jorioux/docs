@@ -1,4 +1,4 @@
-# :fontawesome-regular-bell: Push Notifications
+# :material-bell-ring-outline: Push Notifications
 
 Push notifications in PickleTime are used for various important communications including:
 

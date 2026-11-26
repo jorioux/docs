@@ -1,4 +1,4 @@
-# Events Settings
+# :material-calendar-edit: Events Settings
 
 You may configure event behavior by adjusting the available settings.
 
@@ -26,4 +26,8 @@ Exceptions:
 * Members who remain on the waitlist are not charged.
 
 The event charge will be added to each member's [pending payments](../billing.md#members-pending-payments).
+
+## Heading Image
+
+You can change the cover image that will be shown on the event page. Landscape orientation recommended.
 

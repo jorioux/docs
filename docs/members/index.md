@@ -1,22 +1,22 @@
 # Members management
 
-## Invite Members
+## :material-account-multiple-plus-outline: Invite Members
 
 You can invite members to your Club by using one of these methods:
 
-### Import a list of emails
+### :material-microsoft-excel: Import a list of emails
 
 You can import a list of emails from a CSV file.
 An email with a unique code will be sent to each email in the list.
 
 ![Invitations](../images/invitations.png)
 
-### Send an invite email
+### :material-email-fast-outline: Send an invite email
 
 You can create invitations individually by entering an email address.
 An email with a unique code will be sent to the specified email.
 
-### Generate an Invite Code
+### :material-key-variant: Generate an Invite Code
 
 If you don't have an existing list of emails to provide for invitations, you can generate an Invite Code.
 
@@ -26,7 +26,7 @@ You can also set an expiration date on your Invite Codes.
 
 ![Invite Code](../images/invite-code.png)
 
-## Extra Fields
+## :material-card-account-details-outline: Extra Fields
 
 You might want to set additional informations on your members.
 These types of fields are supported:
@@ -46,10 +46,11 @@ Each extra field supports these parameters:
 | Hidden     | This field will be visible by the administrators only |
 | Restricted | This field will be restricted to editing by administrators only. Otherwise, the member is allowed to edit this field. |
 
-## Send messages
+## :material-send: Send messages
 
 You can send messages to members by selecting them, then select "Send message".
 
 ![Send Message](../images/send-message-users.png)
 
 The message recipients will be able to reply to the message from the Chat.
+

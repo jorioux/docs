@@ -22,7 +22,7 @@ Use the top menu to browse the docs, or use the links below.
 
     ---
 
-    :octicons-arrow-right-24: [Events Management](events/events-management.md)
+    :octicons-arrow-right-24: [Events Management](events/index.md)
 
     :octicons-arrow-right-24: [Events Settings](events/events-settings.md)
 
@@ -47,5 +47,4 @@ Use the top menu to browse the docs, or use the links below.
     :octicons-arrow-right-24: [Push Notifications](push-notifications.md)
 
 </div>
-
 

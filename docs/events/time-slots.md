@@ -1,4 +1,4 @@
-# :fontawesome-solid-rotate: Time Slots
+# :material-calendar-multiple: Time Slots
 
 ![Create time slot](../images/create-time-slot-action.png)
 
@@ -27,3 +27,4 @@ When editing an event that is part of a time slot, a dedicated section displays 
 This feature helps you track participation and manage individual events within the time slot more effectively.
 
 ![Time slot events](../images/time-slot-events.png)
+
